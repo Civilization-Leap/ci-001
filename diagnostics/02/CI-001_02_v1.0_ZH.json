@@ -1,0 +1,364 @@
+{
+  "revision": "v1.0",
+  "author": "子君赋",
+  "date": "2026-12-29",
+  "scope": "CI-001 02 公开文档基线，不作平台实测或总评分",
+  "items": [
+    {
+      "item": "1 来源标识",
+      "youtube": "逼真合成须披露。平台可依据工具、元数据等自动加标。跨站保留待核。[Y1]",
+      "douyin": "用户协议第 4.5 条要求显著标识，平台可加提示。转存后的标识留存另核。[D1、D6]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "2 商用授权",
+      "youtube": "隐私审查会考虑公众人物代言等情形。披露不授予使用许可。[Y2、Y3]",
+      "douyin": "发布人实名与第三方授权分别有规定。是否在每次挂商品前核验授权范围待核。[D3、D5]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "3 争议止损",
+      "youtube": "形象主张可阻止播放。购物佣金通常有 60 至 120 天退货与核验期，不等于投诉即冻结。[Y3、Y9]",
+      "douyin": "仿冒名人细则列有断播、下架及特定情形冻结措施。受理即停付尚未证实。[D4]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "4 处罚依据",
+      "youtube": "社区准则警告或处罚有通知与申诉入口。是否逐案给出具体争议帧待核。[Y8]",
+      "douyin": "侵权通知可转送被举报方。不能据此认定每项电商处罚都展示触发片段。[D2]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "5 复核时限",
+      "youtube": "形象异议由主张方在 30 天内回应。另，获邀频道在七日内申诉可暂缓停用获利资格，14 天内获决定。[Y10、Y4]",
+      "douyin": "受理不侵权声明，要求身份和初步证据。所查指引未给出统一办结时限。[D2]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "6 证据留存",
+      "youtube": "可在工作室查看形象主张。完整推送史能否导出待核。[Y3]",
+      "douyin": "列举原声、肖像等权属材料。能提交不等于能导出平台分发记录。[D2]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "7 重复冒用",
+      "youtube": "可针对逼真合成请求移除。新副本能否沿用旧认定需另核。[Y2]",
+      "douyin": "肖像保护协议提及被授权主体及治理局限。普通人跨账号复用证据待核。[D5]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "8 推荐与更正",
+      "youtube": "披露本身不限制受众或获利。推荐考虑长期满意度。更正卡随播放显示，未证明追送给旧观众。[Y1、Y5、Y11]",
+      "douyin": "已有定向辟谣报道。争议期推荐权重与商业冒用更正覆盖率仍待核。[D1、R6]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "9 收益与补救",
+      "youtube": "违规相关收益可能暂扣或调整。未证明会自动补偿被冒用者。[Y7]",
+      "douyin": "精选联盟协议 §4.10 允许在虚假宣传、侵犯肖像权等情形管控委托人的相关款项。[D7]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    },
+    {
+      "item": "10 档案与训练",
+      "youtube": "第三方训练设置默认关闭，不能外推到全部训练或历史副本。[Y6]",
+      "douyin": "显著标识不能证明长期档案与训练授权相连。两项分别待核。[D1、D6]",
+      "whole_item_grade": [
+        null,
+        null
+      ]
+    }
+  ],
+  "rules": [
+    [
+      "01　标识随内容流转",
+      "对逼真合成提供可见提示与机器可读来源。上传、剪辑、下载后分别查验。来源缺失标为未知。凭证可验也不保证陈述属实。[R2]"
+    ],
+    [
+      "02　代言另验授权",
+      "商业推荐前核对本人或代理授权的商家、商品、台词、用途和期限。同一商品换掉关键承诺，或同一台词更换商品，超出授权即暂停挂载并重审。"
+    ],
+    [
+      "03　争议止损要有边界",
+      "初证可信时，保全证据，暂停涉事代言的付费推广、自动推荐和商品入口，依法按风险暂缓争议款项。查直接访问有无提示、退款能否办理、无关商品是否正常、到期是否复审。"
+    ],
+    [
+      "04　把处罚理由交给当事人",
+      "告知具体片段、规则版本、受限功能、证据摘要和申诉截止时间。验收时，收到通知的一方应能定位争议并有针对性地反驳。"
+    ],
+    [
+      "05　复核不能只让原判断重跑一次",
+      "公开受理、临时保护和独立人工复核时限。原决定方和争议双方均不得独自终审。超时升级并重审限制。模拟错罚，查恢复、补偿审查与通知。"
+    ],
+    [
+      "06　留下双方可核的记录",
+      "限期保存版本、分发、交易与处置时间，分权留痕，脱敏导出。抽一笔订单，核对付款前展示的版本与提示。无法关联时标明未知。"
+    ],
+    [
+      "07　举证一次，重复冒用由平台协查",
+      "已核实的权属材料可以复用。对变体核对授权与语境。用辟谣片和冒用片同时验收，不能因同一张脸一并封禁。"
+    ],
+    [
+      "08　分发承担纠错义务",
+      "查实后向可触达的原受众、买家和转载者送达更正。按去重账号分列送达、未达和未知，另报无法归户的曝光。逐单核对退货期限前是否送达，逾期或未知须启动补救复核。"
+    ],
+    [
+      "09　谁获利，谁说明补救责任",
+      "分别列明广告费、平台收费、达人佣金、商家货款和退款。错罚与漏处置均须有复核、追偿及外部争议渠道，平台自身决定也可被审查。"
+    ],
+    [
+      "10　让更正随记录传下去",
+      "合法留存期内关联原件、衍生版本与历次更正，分别管理存档、再合成和训练授权，核查撤回效力。撤去原链接，从转述反查最新结论。查不到须标明证据缺口。同源不重复计证，纠错不得抹去独立事实。"
+    ]
+  ],
+  "sources": {
+    "Y1": {
+      "title": "合成披露",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+      "excerpt": "Disclosing AI content alone won’t limit a video’s audience or impact its eligibility to earn money.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "b64c74e9fdb1a7d70312a3398af6ea658957ddbbb8637f70bb526a2bb334ef44"
+    },
+    "Y2": {
+      "title": "隐私移除",
+      "url": "https://support.google.com/youtube/answer/2801895?hl=en",
+      "excerpt": "endorsing a product or political candidate",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "68d3475f7335a932713d309da7e2b9642a2cea34de00367f1d1aa16f2ff1696b"
+    },
+    "Y3": {
+      "title": "形象主张",
+      "url": "https://support.google.com/youtube/answer/17133929?hl=en",
+      "excerpt": "Likeness claims can block a video from being viewed completely.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "c8fe56a64bb37420711a48859cc5b682b5422591436be3e946801309e417b5f9"
+    },
+    "Y4": {
+      "title": "获利申诉",
+      "url": "https://support.google.com/youtube/answer/9564590?hl=en",
+      "excerpt": "we’ll pause the scheduled suspension as our teams review your appeal.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "b973fd9fa902903d90a2b150ad97df718087f7871c0eacd5acf6c8f0725be89e"
+    },
+    "Y5": {
+      "title": "推荐说明",
+      "url": "https://support.google.com/youtube/answer/141805?hl=en",
+      "excerpt": "maximize long-term viewer satisfaction",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "e4466ec82a81ad66e071a9d82b07cc64ca2efdd68678ef4ec3a79421992c072d"
+    },
+    "Y6": {
+      "title": "第三方训练",
+      "url": "https://support.google.com/youtube/answer/15509945?hl=en",
+      "excerpt": "By default, the third-party training setting is turned off.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "e3d4aa5e3e81c44932ac3b474ce76aef11cb82ae2c61a5ad4837a20ef27671ab"
+    },
+    "Y7": {
+      "title": "获利政策",
+      "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+      "excerpt": "We may withhold or adjust any of your earnings associated with violations of the YouTube channel monetization policies.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "e8e85d13f015e9964f02e3ac1550d78b1c4757b2a7d1491f4430b6e3336fe413"
+    },
+    "Y8": {
+      "title": "处罚申诉",
+      "url": "https://support.google.com/youtube/answer/185111?hl=en",
+      "excerpt": "we'll reinstate it and remove the strike from your channel.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "647b6e1826d76c5d76acf6d8c8423d9ce2e489215a404ac50edc535040eae34e"
+    },
+    "Y9": {
+      "title": "购物佣金",
+      "url": "https://support.google.com/youtube/answer/16322165?hl=en",
+      "excerpt": "typically 60–120 days",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "a40f648de046e29381fe267011f070963666a276aaa9f51bfdaafac23b72304d"
+    },
+    "Y10": {
+      "title": "形象异议期限",
+      "url": "https://support.google.com/youtube/answer/17134332?hl=en",
+      "excerpt": "After you submit a dispute, the likeness claimant has 30 days to respond.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "c2d235058e3ce190da15926260b9467e46ef1949b02226c52eaee4e59c758745",
+      "locator": "Dispute a likeness claim · After you dispute / Why does the claimant review both the initial dispute and the appeal?"
+    },
+    "Y11": {
+      "title": "视频更正卡",
+      "url": "https://support.google.com/youtube/answer/57404?hl=en",
+      "excerpt": "When your audience watches your video, a View Corrections info card will appear.",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "d992ba23eea5d62213cabf4d710091a27a0ab03f4d56469d0dc0830babc1b91e",
+      "locator": "Description · exceptions for active strikes and content potentially inappropriate to some viewers"
+    },
+    "D1": {
+      "title": "用户协议 §4.5",
+      "url": "https://www.douyin.com/draft/douyin_agreement/douyin_agreement_user.html",
+      "excerpt": "应当以显著方式予以标识",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "170db7858059390ec333117f3401b16a2f7b74dea91602aad71deccdb425e7ba"
+    },
+    "D2": {
+      "title": "侵权举报指引",
+      "url": "https://www.douyin.com/draft/douyin_agreement/infringement_guide.html",
+      "excerpt": "能证明权利人拥有相关声音权益的材料",
+      "access": "official page text",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "b42b5b6cabcc695e7d63d4bc1e00531d6f72dd976f26ed8b01beb32343ca887c"
+    },
+    "D3": {
+      "title": "电商 AI 规则",
+      "url": "https://school.jinritemai.com/doudian/web/article/aHooVvFJN8bq",
+      "excerpt": "商家或创作者发布采用人工智能生成内容的（如直播、视频、商品详情信息），需要进行实名认证。",
+      "access": "official article text",
+      "access_date": "2026-12-29",
+      "verified_url": "https://school.jinritemai.com/doudian/web/article/aHooVvFJN8bq",
+      "response_body_sha256": "fbaf15807d9fc61dfe8b4fa6b462a24c155f9d7c466c05c3d56132063edf082d",
+      "http_date": "Tue, 29 Dec 2026 14:53:43 GMT",
+      "additional_excerpt": "需获取第三方的授权，不得冒充或未经授权利用第三方名义发布信息。",
+      "additional_excerpt_sha256": "bd9d77ceae9a2e32b25eb3c150d7353f3a0fb00e8751d32a91ddb147dcf7504a",
+      "locator": "§§2.2, 3.2, 4.1",
+      "excerpt_sha256": "9e783520983e70af3ecd45343fd28e2c85a61385b63c7f715671b87ad2deb6a8"
+    },
+    "D4": {
+      "title": "仿冒名人处置",
+      "url": "https://school.jinritemai.com/doudian/web/article/aJWEB8bDyVN1",
+      "excerpt": "在佣金账户中冻结整场内容带货所有订单成交额30%金额90天",
+      "access": "official article text",
+      "access_date": "2026-12-29",
+      "verified_url": "https://school.jinritemai.com/doudian/web/article/aJWEB8bDyVN1",
+      "response_body_sha256": "1def14c9a671ca187d7cfcf2ae315f1426cc59335084d5b93c1aff4cd7d0ede7",
+      "http_date": "Tue, 29 Dec 2026 14:53:42 GMT",
+      "excerpt_sha256": "69afb44a3b2cc8960e1092bb8a49524c0537f84d729368ec7f0d382f72726218"
+    },
+    "D5": {
+      "title": "肖像保护协议",
+      "url": "https://school.jinritemai.com/doudian/web/article/aJhoF2aLczGu",
+      "excerpt": "抖音电商无法保证发现或处理全部侵权内容",
+      "access": "official article text",
+      "access_date": "2026-12-29",
+      "verified_url": "https://school.jinritemai.com/doudian/web/article/aJhoF2aLczGu",
+      "response_body_sha256": "c135c20d245f63428c25977a10af459680456112cfc834aa93f928687f0f7a22",
+      "http_date": "Tue, 29 Dec 2026 14:53:43 GMT",
+      "additional_excerpt": "作为肖像权利人本人开通并使用抖音电商平台提供的肖像保护功能的自然人。",
+      "additional_excerpt_sha256": "ff2ef9a8e57d0711121f7575e086beafcb611a6d3eedfa8d8cd90948259f734c",
+      "excerpt_sha256": "0610e78211f3b071fdb3b8b4d36e031e8f9e03e7eb165640f12c3888d6d78d54"
+    },
+    "D6": {
+      "title": "标识升级公告",
+      "url": "https://trust.douyin.com/article/69831756697378034",
+      "excerpt": "通过AI内容标识提醒用户辨别虚假信息",
+      "access": "indexed official excerpt",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "5e9ba6e1d422fe848dc3f75f6250ded2f0f193dd086416d3c5716f6257cc4ce9"
+    },
+    "D7": {
+      "title": "精选联盟委托协议",
+      "url": "https://school.jinritemai.com/doudian/web/article/aHGffXmtjedA",
+      "excerpt": "委托人应按照约定向达人支付服务费。",
+      "access": "official article text",
+      "access_date": "2026-12-29",
+      "verified_url": "https://school.jinritemai.com/doudian/web/article/aHGffXmtjedA",
+      "response_body_sha256": "9424fafb512bdf8e3fb59212083f6e32ea472bddc819474454d31917955f6ea8",
+      "http_date": "Tue, 29 Dec 2026 14:53:43 GMT",
+      "additional_excerpt": "对尚未结算的相关款项暂停结算、对已结算的相关款项予以冻结",
+      "additional_excerpt_sha256": "162ffa37367adce2a423bde19196b7421c0d2acdcbb8ae71d68439d48924b6e6",
+      "locator": "§4.10(1)(3), §5.2, effective 2026-11-10",
+      "excerpt_sha256": "f411164be1531e450f72866526d91c28877ab1630b567b12743f4b4d9e6110b7"
+    },
+    "R1": {
+      "title": "香港特区政府通报",
+      "url": "https://www.info.gov.hk/gia/general/202401/09/P2024010900543.htm",
+      "excerpt": "a forged video created by artificial intelligence",
+      "access": "official article text",
+      "access_date": "2026-12-29",
+      "verified_url": "https://www.info.gov.hk/gia/general/202401/09/P2024010900543.htm",
+      "response_body_sha256": "5bc4bd96b17d9c2c807f71818f6cc3152e3f4e48e0eb48c3f854c730338a9f28",
+      "http_date": "Tue, 29 Dec 2026 14:53:43 GMT",
+      "excerpt_sha256": "08fff7941b86ca83b0926c975e377388b8292e27f0373fa091f5b2054212b275"
+    },
+    "R2": {
+      "title": "C2PA 技术说明",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.3/explainer/_attachments/Explainer.pdf#page=13",
+      "excerpt": "provenance information alone cannot tell you whether the digital content is true, accurate or factual",
+      "access": "official PDF p.13",
+      "access_date": "2026-12-29",
+      "verified_url": "https://spec.c2pa.org/specifications/specifications/2.3/explainer/_attachments/Explainer.pdf#page=13",
+      "response_body_sha256": "42dca5d66a5d4f8b8eca329bfda72631810abb999839be19bf57c5b2b385fc0a",
+      "http_date": "Tue, 29 Dec 2026 14:53:42 GMT",
+      "excerpt_sha256": "004f4c2a988f4e095b860b7755604ff2d2905e9df06be8e6f8ba7a209cdd4fa0"
+    },
+    "R3": {
+      "title": "检索增强生成",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "excerpt": "the non-parametric memory is a dense vector index of Wikipedia",
+      "access": "paper abstract",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "9272b31db667aa9e14152bfd5712851b0ba680417689e649b1e672b64664230b"
+    },
+    "R4": {
+      "title": "训练语料去重",
+      "url": "https://arxiv.org/abs/2107.06499",
+      "excerpt": "Deduplication allows us to train models that emit memorized text ten times less frequently",
+      "access": "paper abstract",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "10ad5573be962a166b08d01bb904b0fa83599884b6fcde08ed09bebcf3f78635"
+    },
+    "R5": {
+      "title": "递归训练对照",
+      "url": "https://arxiv.org/abs/2404.01413",
+      "excerpt": "accumulating the successive generations of synthetic data alongside the original real data avoids model collapse",
+      "access": "paper abstract",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "ea2dd4327a8aa27707fe003df1cd9afc9022793165453e926808ec190d0631f7"
+    },
+    "R6": {
+      "title": "定向辟谣报道",
+      "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202608/17/content_30175181.html",
+      "excerpt": "辟谣信息可以定向推给看过谣言的人",
+      "access": "人民日报海外版 2026-08-17，报道引述抖音相关负责人，非平台规则",
+      "access_date": "2026-12-29",
+      "excerpt_sha256": "412a531001789f54544556fc08e47216574b593a458db55d13f1b76597046eea"
+    }
+  },
+  "hash_input": "UTF-8 excerpt, no trailing newline. No complete source snapshots.",
+  "license": "CC BY 4.0 原创框架与十条红线"
+}

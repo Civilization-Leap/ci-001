@@ -1,5 +1,7 @@
 # CI-001 · 不可逆封闭判据
 
+[CI-001 · 02 · 那句话，你一辈子都没说过](https://www.civitas.top/topics/survival/ci-001-02/) · [v1.0](diagnostics/02/) · 深伪大流行下的电商、内容创作者与跨代记忆。假代言下架以后，更正能否在退货期限前找到买家？
+
 [公开硬诊断 01 号｜当 Agent 拿到合法授权，刹车到底装在哪？](diagnostics/01/CI-001_01_v1.0.1.md) · Claude Code × WorkBuddy 公开文档基线版 v1.0.1 · [原包下载](diagnostics/01/CI-001_01_v1.0.1.zip) · 欢迎提交隔离复核证据。
 
 [LeaderboardCoup · 代码换了，三个对勾还在](diagnostics/01/leaderboardcoup/ZH.md) · [下载双语清单 PDF](diagnostics/01/leaderboardcoup/CI-001_01_Redlines_ZH_EN.pdf)
