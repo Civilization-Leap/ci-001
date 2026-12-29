@@ -2,6 +2,8 @@
 
 [Public Audit 01 · Claude Code × WorkBuddy](diagnostics/01/CI-001_01_v1.0.1.md) · Documentation baseline v1.0.1 in Chinese. [Download the original package](diagnostics/01/CI-001_01_v1.0.1.zip). No live product scores.
 
+[LeaderboardCoup · If a skill’s bundled script changes, what happens to yesterday’s approval?](diagnostics/01/leaderboardcoup/README.md) · [Download the bilingual PDF](diagnostics/01/leaderboardcoup/CI-001_01_Redlines_ZH_EN.pdf)
+
 **First real-system record:** [REAL-001 maintainer self-assessment](assessments/REAL-001_EN.md) applies the 16 fields to this repository’s live GitHub publication path: C=1 / E=? / R=1. Interests are disclosed; independent review is not completed. It is maintainer use, not external adoption.
 
 **AI-first validation:** [deterministic intake and regression suite](ai-validation/) verifies source quotations, separates hypotheses from observations, and prevents AI-assisted records from being described as external validation. AI testing is internal evidence; human participation is optional and is not a release gate.
