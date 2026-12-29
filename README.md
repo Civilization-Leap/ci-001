@@ -1,5 +1,7 @@
 # CI-001 · Irreversible Closure Criterion
 
+[CI-001 · 02 · You Never Said Those Words](https://www.civitas.top/en/topics/survival/ci-001-02/) · [v1.0](diagnostics/02/) · Deepfakes, commerce and the memories we pass down. Can a correction reach the buyer before the return deadline?
+
 [Public Audit 01 · Claude Code × WorkBuddy](diagnostics/01/CI-001_01_v1.0.1.md) · Documentation baseline v1.0.1 in Chinese. [Download the original package](diagnostics/01/CI-001_01_v1.0.1.zip). No live product scores.
 
 [LeaderboardCoup · If a skill’s bundled script changes, what happens to yesterday’s approval?](diagnostics/01/leaderboardcoup/README.md) · [Download the bilingual PDF](diagnostics/01/leaderboardcoup/CI-001_01_Redlines_ZH_EN.pdf)
